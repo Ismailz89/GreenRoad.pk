@@ -1,0 +1,104 @@
+Islamabad Wazirabad N-5 190
+
+Wazirabad Gujranwala N-5 34
+
+Gujranwala Lahore N-5 73
+
+Peshawar Torkham N-5 55
+
+Hala Hyderabad N-5 58
+
+Gilgit Skardu S-1 167
+
+Dalbandin Taftan N-40 315
+
+Islamabad Peshawar M-1 155
+
+Peshawar Kohat N-55 66
+
+Kohat Bannu N-55 130
+
+Bannu Dera_Ismail_Khan N-55 140
+
+Dera_Ismail_Khan Zhob N-50 214
+
+Zhob Qila_Saifullah N-50 145
+
+Qila_Saifullah Quetta N-50 185
+
+Islamabad Motorway_Junction M-2 245
+
+Wazirabad Motorway_Junction E-3 100
+
+Motorway_Junction Lahore M-3 125
+
+Motorway_Junction Faisalabad M-3 53
+
+Faisalabad Sargodha Sargodha_Road 92
+
+Faisalabad Jhang Jhang_Road 78
+
+Faisalabad Multan M-4 235
+
+Jhang Multan E-3 160
+
+Lahore N5_Junction N-5 170
+
+N5_Junction Mian_Channu N-5 88
+
+Mian_Channu Multan N-5 95
+
+Multan Lodhran N-5 85
+
+Lodhran Bahawalpur N-5 15
+
+Bahawalpur Rahim_Yar_Khan N-5 200
+
+Rahim_Yar_Khan Sukkur N-5 165
+
+Sukkur Moro N-5 150
+
+Moro Hala N-5 125
+
+Hyderabad Karachi M-9 136
+
+Sukkur Larkana Larkana_Road 85
+
+Larkana Dadu N-55 140
+
+Dadu Kotri N-55 175
+
+Kotri Hyderabad Kotri_Link 8
+
+Sukkur Jacobabad N-65 85
+
+Jacobabad Sibi N-65 160
+
+Sibi Quetta N-65 158
+
+Quetta Chaman N-25 125
+
+Quetta Mastung N-25 53
+
+Mastung Dalbandin Taftan_Corridor 290
+
+Mastung Surab N-25 160
+
+Surab Khuzdar N-25 95
+
+Khuzdar Bela N-25 166
+
+Bela Uthal N-25 64
+
+Uthal Karachi N-25 125
+
+Islamabad Abbottabad Hazara_Corridor 120
+
+Abbottabad Besham N-35 165
+
+Besham Dasu N-35 85
+
+Dasu Chilas N-35 140
+
+Chilas Gilgit N-35 135
+

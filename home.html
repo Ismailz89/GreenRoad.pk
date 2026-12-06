@@ -1,0 +1,144 @@
+<style>
+  .gr-hero {
+    min-height: clamp(310px, 43vw, 450px);
+    box-sizing: border-box;
+    padding: 40px 22px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    border-radius: 18px;
+    background-color: #244632;
+    background-image:
+      linear-gradient(rgba(10, 28, 18, 0.48), rgba(8, 25, 17, 0.64)),
+      url("app/static/forest-road.jpg");
+    background-size: cover;
+    background-position: center 45%;
+  }
+
+  .gr-hero h1 {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: clamp(3rem, 7vw, 5.8rem);
+    line-height: 1.05;
+    letter-spacing: -0.055em;
+  }
+
+  .gr-hero p {
+    max-width: 550px;
+    margin: 18px auto 0;
+    color: #f3f7ed;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.55;
+  }
+
+  .gr-features {
+    margin-top: 32px;
+  }
+
+  .gr-features h2 {
+    margin: 0 0 16px;
+    padding: 0;
+    font-size: 1.55rem;
+    color: #193d2b;
+  }
+
+  .gr-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .gr-card {
+    padding: 18px 20px;
+    background: #ffffff;
+    border: 1px solid #dbe5da;
+    border-top: 3px solid #729a77;
+    border-radius: 10px;
+  }
+
+  .gr-card h3 {
+    margin: 0 0 6px;
+    padding: 0;
+    font-size: 1.05rem;
+    color: #214c34;
+  }
+
+  .gr-card p {
+    margin: 0;
+    color: #42574a;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 1000px) {
+    .gr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 600px) {
+    .gr-grid { grid-template-columns: 1fr; }
+  }
+  /* White, rounded feature cards like the reference */
+[class*="st-key-gr_card_"] {
+  box-sizing: border-box;
+  min-height: 185px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e3e9df;
+  border-radius: 22px;
+  box-shadow: 0 5px 18px rgba(20, 45, 28, 0.12);
+}
+
+.gr-feature-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  text-align: center;
+}
+
+.gr-feature-copy h3 {
+  margin: 0 0 6px;
+  padding: 0;
+  color: #254333;
+  font-size: 1.3rem;
+  line-height: 1.25;
+}
+
+.gr-feature-copy p {
+  margin: 0;
+  color: #46564b;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Only the calculator button inside its card */
+.st-key-gr_open_range button {
+  min-height: 44px;
+  padding: 8px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #49752e;
+  color: white;
+}
+
+.st-key-gr_open_range button p {
+  color: inherit;
+  font-weight: 700;
+}
+
+.st-key-gr_open_range button:hover {
+  background: #355c20;
+  color: white;
+}
+</style>
+
+<section class="gr-hero">
+  <div>
+    <h1>GreenRoad.pk</h1>
+    <p>
+      An EV trip planner for Pakistan. Explore charging stations,
+      estimate your driving range, and plan where to recharge along the way.
+    </p>
+  </div>
+</section>
+
+</section>
