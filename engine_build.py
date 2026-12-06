@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 ENGINE = ROOT / ("ev_engine.exe" if os.name == "nt" else "ev_engine")
-SOURCES = ["main.cpp", "station_finder.cpp"]
+SOURCES = ["main.cpp", "Station_finder.cpp"]
 
 
 def prepare_engine():
